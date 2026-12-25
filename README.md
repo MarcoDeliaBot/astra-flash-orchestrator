@@ -1,6 +1,6 @@
 # Astra orchestrates. GLM-5.3-Flash implements.
 
-[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-Donate-yellow?style=for-the-badge&logo=buy-me-a-coffee)](https://github.com/sponsors/MarcoDeliaBot)
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-Donate-yellow?style=for-the-badge&logo=buy-me-a-coffee)](https://github.com/sponsors/MarcoDeliaBot?frequency=one-time)
 
 Optional support for MarcoDeliaBot. This project is free to use.
 
